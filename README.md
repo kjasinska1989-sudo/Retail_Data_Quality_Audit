@@ -125,6 +125,26 @@ Revenue readiness was assessed independently of overall data quality. Orders wit
 - Quality_Report – Data quality KPIs and revenue readiness
 - Issue_Log – Documented issues, severity, business impact and recommended actions
 
+
+## Data Quality Dashboard
+
+### Data Quality Targets vs Actual
+
+![Data Quality Targets](Data%20Quality%20Targets.png)
+
+### Record Validation
+
+![Record Validation](Record%20Validation.png)
+
+### Revenue Readiness
+
+![Revenue Readiness](Revenue%20Readiness.png)
+
+## Project File
+
+[Download Retail Data Quality Audit](Retail_Data_Quality_Audit.xlsx)
+
+
 ## Author
 
 Kamila Jasinska
